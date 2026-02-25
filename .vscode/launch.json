@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "StudentDriver",
+            "request": "launch",
+            "mainClass": "StudentDriver",
+            "projectName": "Clean_755cacee"
+        },
+        {
+            "type": "java",
+            "name": "HashMapExample",
+            "request": "launch",
+            "mainClass": "HashMapExample",
+            "projectName": "Clean"
+        }
+    ]
+}
