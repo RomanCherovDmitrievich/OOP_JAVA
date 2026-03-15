@@ -1,5 +1,8 @@
 {
-    "java.project.sourcePaths": ["src"],
+    "java.project.sourcePaths": [
+        "src",
+        "srcPractice"
+    ],
     "java.project.outputPath": "bin",
     "java.project.referencedLibraries": [
         "../javafx-sdk-25.0.1/lib/*.jar"

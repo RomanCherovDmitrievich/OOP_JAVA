@@ -1,4 +1,1 @@
-#avac HashMapExample.java && java HashMapExample && rm -f *.class
-#javac LetteersS.java && java LetteersS && rm -f *.class
-#javac StudentDriver.java && java StudentDriver && rm -f *.class
-javac PrintStudent.java && java PrintStudent && rm -f *.class
+javac sortAndSearch.java && java sortAndSearch && rm -f *.class

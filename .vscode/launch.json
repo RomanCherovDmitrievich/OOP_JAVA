@@ -3,17 +3,60 @@
     "configurations": [
         {
             "type": "java",
-            "name": "StudentDriver",
+            "name": "MonteCarloSimple",
             "request": "launch",
-            "mainClass": "StudentDriver",
+            "mainClass": "MonteCarloSimple",
             "projectName": "Clean_755cacee"
         },
         {
             "type": "java",
-            "name": "HashMapExample",
+            "name": "MonteCarloIntegration",
             "request": "launch",
-            "mainClass": "HashMapExample",
-            "projectName": "Clean"
+            "mainClass": "MonteCarloIntegration",
+            "projectName": "Clean_755cacee"
+        },
+        {
+            "type": "java",
+            "name": "MonteCarloVisualization",
+            "request": "launch",
+            "mainClass": "MonteCarloVisualization",
+            "projectName": "Clean_755cacee"
+        },
+        {
+            "type": "java",
+            "name": "SortedListChecker",
+            "request": "launch",
+            "mainClass": "SortedListChecker",
+            "projectName": "Clean_755cacee"
+        },
+        {
+            "type": "java",
+            "name": "sortAndSearch",
+            "request": "launch",
+            "mainClass": "sortAndSearch",
+            "projectName": "Clean_755cacee"
+        },
+        {
+            "type": "java",
+            "name": "IntegralCalculator",
+            "request": "launch",
+            "mainClass": "IntegralCalculator",
+            "projectName": "Clean_755cacee"
+        },
+        {
+            "type": "java",
+            "name": "SortExample",
+            "request": "launch",
+            "mainClass": "SortExample",
+            "projectName": "Clean_755cacee"
+        },
+        {
+            "type": "java",
+            "name": "RUN",
+            "request": "launch",
+            "mainClass": "${file}",
+            "projectName": "Clean",
+            "console": "internalConsole"
         }
     ]
 }
