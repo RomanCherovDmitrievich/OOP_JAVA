@@ -3,52 +3,17 @@
     "configurations": [
         {
             "type": "java",
-            "name": "MonteCarloSimple",
+            "name": "SimpleRegex",
             "request": "launch",
-            "mainClass": "MonteCarloSimple",
-            "projectName": "Clean_755cacee"
+            "mainClass": "SimpleRegex",
+            "projectName": "Clean"
         },
         {
             "type": "java",
-            "name": "MonteCarloIntegration",
+            "name": "Main",
             "request": "launch",
-            "mainClass": "MonteCarloIntegration",
-            "projectName": "Clean_755cacee"
-        },
-        {
-            "type": "java",
-            "name": "MonteCarloVisualization",
-            "request": "launch",
-            "mainClass": "MonteCarloVisualization",
-            "projectName": "Clean_755cacee"
-        },
-        {
-            "type": "java",
-            "name": "SortedListChecker",
-            "request": "launch",
-            "mainClass": "SortedListChecker",
-            "projectName": "Clean_755cacee"
-        },
-        {
-            "type": "java",
-            "name": "sortAndSearch",
-            "request": "launch",
-            "mainClass": "sortAndSearch",
-            "projectName": "Clean_755cacee"
-        },
-        {
-            "type": "java",
-            "name": "IntegralCalculator",
-            "request": "launch",
-            "mainClass": "IntegralCalculator",
-            "projectName": "Clean_755cacee"
-        },
-        {
-            "type": "java",
-            "name": "SortExample",
-            "request": "launch",
-            "mainClass": "SortExample",
-            "projectName": "Clean_755cacee"
+            "mainClass": "Main",
+            "projectName": "Clean"
         },
         {
             "type": "java",
