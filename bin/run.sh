@@ -1,1 +1,0 @@
-javac sortAndSearch.java && java sortAndSearch && rm -f *.class
